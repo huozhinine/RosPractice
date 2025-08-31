@@ -1,0 +1,28 @@
+[0.257s] Invoking command in '/home/fire/d2lros2/chapt3/topic_ws/src/python_topic': PYTHONPATH=/home/fire/d2lros2/chapt3/topic_ws/build/python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/python_topic build --build-base /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build install --record /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/install.log --single-version-externally-managed install_data
+[0.353s] running egg_info
+[0.353s] writing ../../build/python_topic/python_topic.egg-info/PKG-INFO
+[0.354s] writing dependency_links to ../../build/python_topic/python_topic.egg-info/dependency_links.txt
+[0.354s] writing entry points to ../../build/python_topic/python_topic.egg-info/entry_points.txt
+[0.354s] writing requirements to ../../build/python_topic/python_topic.egg-info/requires.txt
+[0.354s] writing top-level names to ../../build/python_topic/python_topic.egg-info/top_level.txt
+[0.355s] reading manifest file '../../build/python_topic/python_topic.egg-info/SOURCES.txt'
+[0.355s] adding license file 'LICENSE'
+[0.355s] writing manifest file '../../build/python_topic/python_topic.egg-info/SOURCES.txt'
+[0.355s] running build
+[0.355s] running build_py
+[0.355s] copying python_topic/sub_topic.py -> /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build/lib/python_topic
+[0.355s] copying python_topic/pub_topic.py -> /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build/lib/python_topic
+[0.355s] running install
+[0.355s] running install_lib
+[0.356s] copying /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build/lib/python_topic/sub_topic.py -> /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic
+[0.356s] copying /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build/lib/python_topic/pub_topic.py -> /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic
+[0.356s] byte-compiling /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic/sub_topic.py to sub_topic.cpython-310.pyc
+[0.356s] byte-compiling /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic/pub_topic.py to pub_topic.cpython-310.pyc
+[0.357s] running install_data
+[0.357s] running install_egg_info
+[0.357s] removing '/home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic-0.0.0-py3.10.egg-info' (and everything under it)
+[0.358s] Copying ../../build/python_topic/python_topic.egg-info to /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages/python_topic-0.0.0-py3.10.egg-info
+[0.358s] running install_scripts
+[0.368s] Installing pub_topic = python_topic.pub_topic:mainsub_topic script to /home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python_topic
+[0.368s] writing list of installed files to '/home/fire/d2lros2/chapt3/topic_ws/build/python_topic/install.log'
+[0.380s] Invoked command in '/home/fire/d2lros2/chapt3/topic_ws/src/python_topic' returned '0': PYTHONPATH=/home/fire/d2lros2/chapt3/topic_ws/build/python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fire/d2lros2/chapt3/topic_ws/install/python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/python_topic build --build-base /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/build install --record /home/fire/d2lros2/chapt3/topic_ws/build/python_topic/install.log --single-version-externally-managed install_data

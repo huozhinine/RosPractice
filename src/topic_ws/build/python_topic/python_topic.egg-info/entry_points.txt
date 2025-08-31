@@ -1,0 +1,4 @@
+[console_scripts]
+pub_topic = python_topic.pub_topic:main
+sub_topic = python_topic.sub_topic:main
+
